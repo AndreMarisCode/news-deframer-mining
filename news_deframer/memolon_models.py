@@ -55,7 +55,7 @@ def _get_memolon_version(config: Config | None) -> str:
 
 
 def _get_memolon_release_url(filename: str, memolon_version: str) -> str:
-    return f"https://github.com/deframer/memolon-parquet/releases/download/v{memolon_version}/{filename}"
+    return f"https://github.com/AndreMarisCode/memolon-parquet/releases/download/v{memolon_version}/{filename}"
 
 
 def _get_memolon_model_filename(language: str, memolon_version: str) -> str:

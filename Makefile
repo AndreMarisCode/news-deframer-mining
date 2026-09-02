@@ -2,7 +2,7 @@
 
 APP_NAME := miner
 TEXT_LANGUAGE ?= en
-DOCKER_REPO := ghcr.io/deframer/news-deframer-mining
+DOCKER_REPO := ghcr.io/andremariscode/news-deframer-mining
 DOCKER_COMPOSE_FILE ?= docker-compose.yml
 COMPOSE_ENV_FILE ?= .env-compose
 DOCKER_ENV_FLAG := $(if $(wildcard $(COMPOSE_ENV_FILE)),--env-file $(COMPOSE_ENV_FILE),--env-file /dev/null)

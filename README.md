@@ -1,6 +1,6 @@
 # News Deframer - Trend Mining Engine
 
-This is the Trend Mining component for the main [News Deframer](https://github.com/deframer/news-deframer) project.
+This is the Trend Mining component for the main [News Deframer](https://github.com/AndreMarisCode/news-deframer) project.
 
 ## Why Trend Mining?
 
